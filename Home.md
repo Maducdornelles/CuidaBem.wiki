@@ -64,12 +64,48 @@ O *CuidaBemApp* segue uma arquitetura baseada em componentes, facilitando a reut
 
 ---
 
+### API e integração 
+
+- **Validação de Dados:**
+ Antes de realizar a integração, verifica-se se os campos obrigatórios estão preenchidos, garantindo a integridade das informações enviadas.
+
+- **Método de Comunicação:**
+
+Utilização do fetch, método nativo do JavaScript, para realizar requisições HTTP.
+
+Configuração do método HTTP (POST), cabeçalhos (Content-Type: application/json) e corpo da requisição no formato JSON.
+
+
+- **Envio de Dados:**
+
+Os dados são enviados à API utilizando o corpo da requisição (body), convertidos para o formato JSON através de JSON.stringify.
+
+
+- **Tratamento da Resposta:**
+
+Respostas bem-sucedidas são identificadas pela propriedade response.ok.
+
+Os dados retornados da API são extraídos e manipulados no formato JSON.
+
+
+- **Persistência:**
+
+Utilização do AsyncStorage para armazenar informações retornadas pela API, como tokens de autenticação.
+
+
+- **Fluxo Geral:**
+
+A integração é encapsulada em uma função assíncrona que utiliza try-catch para tratar erros de forma eficiente durante o processo.
+
+---
+
 ### Instalação e Configuração
 
 #### Pré-requisitos
 - **Node.js** instalado na versão 20.16.0.
 - **Gerenciador de pacotes** (npm ou yarn).
 - **Emulador Android/iOS** ou dispositivo físico.
+
 
 #### Passos para Instalação
 1. Clone o repositório:
